@@ -7,7 +7,6 @@
 - 🌱 Exploring backend with Node.js & MongoDB (MERN stack)  <br/>
 - 🎯 Goal: Become a full-stack developer & work on impactful projects
 
-- 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/piyush-solanki-075456225) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:solankipiyush6264@gmail.com) 
 
